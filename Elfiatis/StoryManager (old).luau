@@ -1,4 +1,4 @@
--- simple story manager that handles objectives to show
+-- simple story manager that handles objectives | also tells ui to display
 
 local Story = {}
 
